@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+data/raw_dataset.csv
+data/dataset_processed.csv
+data/train.csv
+data/test.csv
+data/val.csv
+data/*.pkl
+data/*.txt
+models/*.pth
