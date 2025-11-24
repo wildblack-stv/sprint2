@@ -1,0 +1,16 @@
+{
+    "vocab_size": 50257,
+    "embed_dim": 128,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "edropout": 0.1,
+    "pad_idx": 50256,
+    "seq_len": 25,
+    "tokenizer": "distilgpt2",
+    "batch_size": 2048,
+    "learning_rate": 0.001,
+    "criterion": "CrossEntropyLoss",
+    "optimizer": "Adam",
+    "ROUGE-1": 0.03803827173258992,
+    "ROUGE-2": 0.0032010048197826527
+}
